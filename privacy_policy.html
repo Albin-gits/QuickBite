@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite - Privacy Policy</title>
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Header with QuickBite theme */
+        header {
+            background: linear-gradient(135deg, #FF8C42 0%, #FF6B1A 100%);
+            color: white;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo i {
+            color: #2E4057;
+        }
+        
+        .back-to-home {
+            background-color: #2E4057;
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.7rem 1.2rem;
+            border-radius: 25px;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .back-to-home:hover {
+            background-color: #1a2d3f;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        /* Privacy Content */
+        .privacy-container {
+            flex: 1;
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        
+        .privacy-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .privacy-header h1 {
+            color: #2E4057;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .privacy-header p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        .privacy-content {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            padding: 2.5rem;
+            border: 1px solid #eee;
+        }
+        
+        .privacy-section {
+            margin-bottom: 2.5rem;
+        }
+        
+        .privacy-section h2 {
+            color: #FF8C42;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .privacy-section h2 i {
+            color: #2E4057;
+        }
+        
+        .privacy-section h3 {
+            color: #2E4057;
+            font-size: 1.2rem;
+            margin: 1.5rem 0 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .privacy-section h3 i {
+            color: #FF8C42;
+            font-size: 1rem;
+        }
+        
+        .privacy-section p, 
+        .privacy-section ul {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        
+        .privacy-section ul {
+            padding-left: 1.5rem;
+        }
+        
+        .privacy-section li {
+            margin-bottom: 0.5rem;
+            position: relative;
+        }
+        
+        .privacy-section li:before {
+            content: "•";
+            color: #FF8C42;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #FFF8F0 0%, #FFF0E0 100%);
+            padding: 1.5rem;
+            border-left: 4px solid #FF8C42;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+            border: 1px solid #FFE0C2;
+        }
+        
+        .highlight p {
+            margin: 0;
+            color: #2E4057;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background: linear-gradient(135deg, #2E4057 0%, #1a2d3f 100%);
+            color: white;
+            font-weight: 500;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        tr:hover {
+            background-color: #f0f7ff;
+        }
+        
+        a {
+            color: #FF8C42;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        a:hover {
+            color: #2E4057;
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #2E4057 0%, #1a2d3f 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: auto;
+        }
+        
+        .footer-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-links a {
+            color: #FF8C42;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .privacy-container {
+                padding: 0 1rem;
+            }
+            
+            .privacy-content {
+                padding: 1.5rem;
+            }
+            
+            .privacy-header h1 {
+                font-size: 2rem;
+            }
+            
+            header {
+                padding: 1rem;
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+            
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .privacy-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .privacy-section h2 {
+                font-size: 1.3rem;
+            }
+            
+            .privacy-section h3 {
+                font-size: 1.1rem;
+            }
+            
+            th, td {
+                padding: 8px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-utensils"></i>
+            QuickBite
+        </div>
+        <a href="home.php" class="back-to-home">
+            <i class="fas fa-arrow-left"></i> Back to Home
+        </a>
+    </header>
+    
+    <main class="privacy-container">
+        <div class="privacy-header">
+            <h1>Privacy Policy</h1>
+            <p>Last updated: June 10, 2025</p>
+        </div>
+        
+        <div class="privacy-content">
+            <div class="privacy-section">
+                <h2><i class="fas fa-info-circle"></i> 1. Introduction</h2>
+                <p>QuickBite is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our cafeteria management system and related services.</p>
+                
+                <div class="highlight">
+                    <p><strong>Note:</strong> By using our services, you agree to the collection and use of information in accordance with this policy. If you disagree with any part of this policy, please do not use our services.</p>
+                </div>
+            </div>
+            
+            <div class="privacy-section">
+                <h2><i class="fas fa-database"></i> 2. Information We Collect</h2>
+                <h3><i class="fas fa-user"></i> 2.1 Personal Information</h3>
+                <p>We may collect personal information that can identify you, including but not limited to:</p>
+                <ul>
+                    <li>Name and contact details (email, phone number)</li>
+                    <li>Payment information (processed securely through our payment processor)</li>
+                    <li>Dietary preferences or restrictions</li>
+                    <li>Order history and preferences</li>
+                </ul>
+                
+                <h3><i class="fas fa-chart-line"></i> 2.2 Non-Personal Information</h3>
+                <p>We automatically collect certain information when you use our services, including:</p>
+                <ul>
+                    <li>Device information (IP address, browser type, operating system)</li>
+                    <li>Usage data (pages visited, time spent, features used)</li>
+                    <li>Cookies and similar tracking technologies</li>
+                </ul>
+            </div>
+            
+            <div class="privacy-section">
+                <h2><i class="fas fa-cogs"></i> 3. How We Use Your Information</h2>
+                <p>We use the collected information for various purposes:</p>
+                <table>
+                    <tr>
+                        <th>Purpose</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>Service Provision</td>
+                        <td>To provide, maintain, and improve our services</td>
+                    </tr>
+                    <tr>
+                        <td>Order Processing</td>
+                        <td>To process and fulfill your food orders</td>
+                    </tr>
+                    <tr>
+                        <td>Communication</td>
+                        <td>To send order confirmations, updates, and respond to inquiries</td>
+                    </tr>
+                    <tr>
+                        <td>Personalization</td>
+                        <td>To personalize your experience and recommend relevant menu items</td>
+                    </tr>
+                    <tr>
+                        <td>Analytics</td>
+                        <td>To analyze usage patterns and improve our services</td>
+                    </tr>
+                    <tr>
+                        <td>Security</td>
+                        <td>To detect and prevent fraud and unauthorized access</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <div class="privacy-section">
+                <h2><i class="fas fa-share-alt"></i> 4. Data Sharing and Disclosure</h2>
+                <p>We may share your information in the following circumstances:</p>
+                <ul>
+                    <li><strong>Service Providers:</strong> With third-party vendors who perform services on our behalf (payment processing, analytics)</li>
+                    <li><strong>Legal Requirements:</strong> When required by law or to protect our rights and safety</li>
+                    <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets</li>
+                </ul>
+                
+                <p>We do not sell your personal information to third parties.</p>
+            </div>
+            
+            <div class="privacy-section">
+                <h2><i class="fas fa-shield-alt"></i> 5. Data Security</h2>
+                <p>We implement appropriate technical and organizational measures to protect your personal information, including:</p>
+                <ul>
+                    <li>Encryption of sensitive data</li>
+                    <li>Secure servers and networks</li>
+                    <li>Regular security assessments</li>
+                    <li>Access controls</li>
+                </ul>
+                
+                <p>However, no method of transmission over the Internet or electronic storage is 100% secure, and we cannot guarantee absolute security.</p>
+            </div>
+            
+            <div class="privacy-section">
+                <h2><i class="fas fa-user-cog"></i> 6. Your Rights and Choices</h2>
+                <h3><i class="fas fa-edit"></i> 6.1 Access and Update</h3>
+                <p>You may access, update, or correct your account information through your account settings.</p>
+                
+                <h3><i class="fas fa-envelope"></i> 6.2 Marketing Communications</h3>
+                <p>You may opt-out of receiving promotional emails by following the unsubscribe instructions in those emails.</p>
+                
+                <h3><i class="fas fa-cookie"></i> 6.3 Cookies</h3>
+                <p>Most web browsers are set to accept cookies by default. You can usually modify your browser settings to decline cookies, but this may affect certain features of our services.</p>
+            </div>
+            
+            <div class="privacy-section">
+                <h2><i class="fas fa-child"></i> 7. Children's Privacy</h2>
+                <p>Our services are not directed to children under 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected personal information from a child under 13, we will take steps to delete such information.</p>
+            </div>
+            
+            <div class="privacy-section">
+                <h2><i class="fas fa-sync-alt"></i> 8. Changes to This Policy</h2>
+                <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the "Last updated" date.</p>
+            </div>
+            
+            <div class="privacy-section">
+                <h2><i class="fas fa-envelope-open-text"></i> 9. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us:</p>
+                <p><strong>Email:</strong> quickbite@gmail.com<br>
+                <strong>Phone:</strong>  +91 98765 43210<br>
+                <strong>Address:</strong> Cafeteria, Magis</p>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="terms_condition.html">Terms & Conditions</a>
+                <a href="privacy_policy.html">Privacy Policy</a>
+                <a href="home.php">Home</a>
+                <a href="contact.php">Contact Us</a>
+            </div>
+            <p>© 2025 QuickBite Cafeteria. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
